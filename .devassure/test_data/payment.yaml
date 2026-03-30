@@ -1,0 +1,11 @@
+payment:
+  card:
+    number: 4242424242424242
+    expiry: 01/2026
+    cvv: 123
+    name: John Doe
+    address: 123 Main St, Anytown, USA
+    city: Anytown
+    state: CA
+    zip: 12345
+    country: USA

@@ -1,0 +1,7 @@
+summary: Go to the product page and verify the content
+priority:
+tags: []
+steps:
+    - open amazon.in url
+    - search for "iphone 14 pro max"
+    - Check if the search results are displayed

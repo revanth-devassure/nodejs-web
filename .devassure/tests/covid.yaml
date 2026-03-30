@@ -1,0 +1,12 @@
+steps:
+  - open http://127.0.0.1:8080/
+  - Verify if the column Country is present
+  - Verify if the column Total Cases is present
+  - Verify if the column Region is present
+  - Verify if the column New cases is present
+  - Verify if the column Total Deaths is present
+  - Verify if the column New deaths is present
+  - Verify if the column Total Recovered is present
+  - Verify if the column New recovered is present
+  - Verify if the column Total Active Cases is present
+  - Verify if the column New vaccinations is present

@@ -1,0 +1,8 @@
+summary: Validate the links present in the signup page
+steps:
+  - open https://app.devassure.io
+  - click on Join free today
+  - click on Terms link
+  - verify the terms page is opened
+  - click on Privacy link
+  - verify the privacy page is opened

@@ -1,0 +1,17 @@
+steps:
+  - open https://huggingface.co/datasets/open-index/hacker-news
+  - Verify if ID column is present
+  - Verify if deleted column is present
+  - Verify if type column is present
+  - Verify if by column is present
+  - Verify if time column is present
+  - Verify if text column is present
+  - Verify if dead column is present
+  - Verify if parent column is present
+  - Verify if poll column is present
+  - Verify if score column is present
+  - Verify if url column is present
+  - Verify if title column is present
+  - Verify if parts column is present
+  - Verify if descendants column is present
+  - Verify if order column is present

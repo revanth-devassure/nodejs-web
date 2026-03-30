@@ -1,0 +1,16 @@
+steps:
+  - open https://www.kaggle.com/datasets/shivamb/disney-movies-and-tv-shows
+  - Verify if Type column is present
+  - Verify if ShowId is present
+  - Verify if Title is present
+  - Verify if Director is present
+  - Verify if Cast is present
+  - Verify if Country is present
+  - Verify if DateAdded is present
+  - Verify if ReleaseYear is present
+  - Verify if Rating is present
+  - Verify if Duration is present
+  - Verify if ListedIn is present
+  - Verify if Description is present
+  - Verify if PaymentOptions is present
+  - Verify if CardSaved is present

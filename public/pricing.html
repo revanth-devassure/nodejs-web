@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing | Orbit Billing</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Checkout Demo</p>
+          <h1>Pricing and checkout verification</h1>
+          <p class="section-copy">
+            Select the Growth plan, switch countries, add seats, enable support, and validate the pricing summary.
+          </p>
+        </div>
+        <a class="secondary-link" href="/">Back home</a>
+      </section>
+
+      <section class="checkout-grid">
+        <div class="config-panel">
+          <div class="panel">
+            <h2>1. Select plan</h2>
+            <label class="field">
+              <span>Plan</span>
+              <select id="plan">
+                <option value="starter">Starter</option>
+                <option value="growth" selected>Growth</option>
+                <option value="scale">Scale</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Billing</span>
+              <select id="billing">
+                <option value="monthly" selected>Monthly</option>
+                <option value="yearly">Yearly</option>
+              </select>
+            </label>
+            <button id="checkoutButton" class="primary-button" type="button">Continue to checkout</button>
+          </div>
+
+          <div id="checkoutPanel" class="panel hidden">
+            <h2>2. Checkout details</h2>
+            <label class="field">
+              <span>Country</span>
+              <select id="country">
+                <option value="USA" selected>USA</option>
+                <option value="India">India</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Extra seats</span>
+              <input id="extraSeats" type="number" min="0" value="0" />
+            </label>
+
+            <label class="toggle-field" for="prioritySupport">
+              <div>
+                <span>Priority support</span>
+                <small>Faster help and onboarding assistance</small>
+              </div>
+              <input id="prioritySupport" type="checkbox" />
+            </label>
+
+            <label class="field">
+              <span>Promo code</span>
+              <div class="promo-row">
+                <input id="promoCode" type="text" value="" placeholder="Enter promo code" />
+                <button id="applyPromoButton" class="secondary-button" type="button">Apply</button>
+              </div>
+            </label>
+
+            <p id="promoMessage" class="promo-message" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <aside class="summary-panel">
+          <div class="panel summary-card">
+            <div class="summary-heading">
+              <div>
+                <p class="eyebrow">Order summary</p>
+                <h2 id="summaryPlanName">Growth Plan</h2>
+              </div>
+              <span id="summaryBilling" class="billing-pill">Monthly</span>
+            </div>
+
+            <div class="summary-group">
+              <p class="group-title">Breakdown</p>
+              <div class="line-item">
+                <span>Base price</span>
+                <strong id="basePriceValue">$0.00</strong>
+              </div>
+              <div class="line-item">
+                <span>Add-ons</span>
+                <strong id="addonsValue">$0.00</strong>
+              </div>
+              <div class="line-item" id="discountRow">
+                <span>Discount</span>
+                <strong id="discountValue">$0.00</strong>
+              </div>
+              <div class="line-item">
+                <span>Taxes</span>
+                <strong id="taxesValue">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="summary-group">
+              <p class="group-title">Add-on details</p>
+              <div class="line-item">
+                <span>Extra seats</span>
+                <strong id="extraSeatsValue">$0.00</strong>
+              </div>
+              <div class="line-item">
+                <span>Priority support</span>
+                <strong id="prioritySupportValue">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="total-row">
+              <span>Total due today</span>
+              <strong id="totalValue">$0.00</strong>
+            </div>
+
+            <div class="meta-notes">
+              <p id="conversionNote">USD pricing shown for USA.</p>
+              <p id="taxNote">Tax is calculated after discounts are applied.</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/pricing-logic.js"></script>
+    <script src="/pricing.js"></script>
+  </body>
+</html>
