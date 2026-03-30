@@ -44,6 +44,11 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (pathname === "/privacy") {
+    sendFile(res, path.join(publicDir, "privacy.html"));
+    return;
+  }
+
   const safePath = path.normalize(path.join(publicDir, pathname));
   if (!safePath.startsWith(publicDir)) {
     res.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
